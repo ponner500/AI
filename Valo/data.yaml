@@ -1,0 +1,13 @@
+train: C:\Users\pieon\OneDrive\Desktop\iajshd\train\images
+val: C:\Users\pieon\OneDrive\Desktop\iajshd\valid\images
+test: C:\Users\pieon\OneDrive\Desktop\iajshd\test\images
+
+nc: 1
+names: ['Bot']
+
+roboflow:
+  workspace: drew-cvots
+  project: valorant-eekti-tu8b6
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/drew-cvots/valorant-eekti-tu8b6/1
